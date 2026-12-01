@@ -87,6 +87,12 @@
     "type": "latido",
     "id": null,
     "text": "1 activos"
+   },
+   {
+    "ts": "2026-12-01T22:24:42+01:00",
+    "type": "retirado",
+    "id": "3546993954",
+    "text": "Podbike, Frikar, Velomobil, 3 Akkus, Anhängerkupplung, nur 60km"
    }
   ]
  },
@@ -116,9 +122,9 @@
    "description": "Das 162 von 180 Stück aus der ersten Serie.\nIch bin jetzt weniger als 100 Kilomter damit gefahren,\ndeshalb in gute, interessierte Hände abzugeben.\nAktueller Neupreis, 11300 Euro, mit nur einem Akku und ohne Anhängerkupplung.\n1 Ersatz Riemen\n1x Ersatzreifen mit Spikes, unbenutzt\nBaujahr, Anfang 2025\nhttps://www.youtube.com/watch?v=dRdL5aQ4GQo\nhttps://www.youtube.com/watch?v=6GDeaPwgUXc",
    "description_hash": "dbcd9c3595caed44",
    "photo_url": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/56/56c840a8-d93d-4ff0-aa9e-0d5fd12411f1?rule=$_59.JPG",
-   "status": "active",
+   "status": "retired",
    "first_seen": "2026-10-20T20:32:29+02:00",
-   "last_seen": "2026-12-01T06:19:03+01:00",
+   "last_seen": "2026-12-01T22:24:42+01:00",
    "last_detail_check": "2026-11-29T20:28:06+01:00",
    "queries": [
     "frikar",
