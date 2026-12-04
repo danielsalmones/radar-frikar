@@ -1,6 +1,6 @@
 # Informe del radar — podbike · frikar
 
-> Autogenerado por `src/radar.py` (no editar a mano). Actualizado: 04 Dec 2026 20:24 (Europe/Madrid).
+> Autogenerado por `src/radar.py` (no editar a mano). Actualizado: 04 Dec 2026 20:56 (Europe/Madrid).
 
 **Anuncios en seguimiento:** 2 · activos: 0 · retirados: 2
 **Mínimo histórico visto:** 6.000 € · **máximo:** 7.777 €
