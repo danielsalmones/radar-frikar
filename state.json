@@ -9,7 +9,7 @@
   "sort_param_detected": "sorter=newestOfferTime",
   "consecutive_blocked": 0,
   "pause_until": null,
-  "last_heartbeat": "2026-11-29T11:35:57+01:00",
+  "last_heartbeat": "2026-12-06T11:39:35+01:00",
   "robots": {
    "checked": "2026-12-05T20:21:22+01:00",
    "blocked_us": false,
@@ -93,6 +93,12 @@
     "type": "retirado",
     "id": "3546993954",
     "text": "Podbike, Frikar, Velomobil, 3 Akkus, Anhängerkupplung, nur 60km"
+   },
+   {
+    "ts": "2026-12-06T11:39:36+01:00",
+    "type": "latido",
+    "id": null,
+    "text": "0 activos"
    }
   ]
  },
