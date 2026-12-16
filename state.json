@@ -7,7 +7,7 @@
    "frikar"
   ],
   "sort_param_detected": "sorter=newestOfferTime",
-  "consecutive_blocked": 1,
+  "consecutive_blocked": 0,
   "pause_until": null,
   "last_heartbeat": "2026-12-06T11:39:35+01:00",
   "robots": {
