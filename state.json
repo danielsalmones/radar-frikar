@@ -7,9 +7,9 @@
    "frikar"
   ],
   "sort_param_detected": "sorter=newestOfferTime",
-  "consecutive_blocked": 1,
+  "consecutive_blocked": 0,
   "pause_until": null,
-  "last_heartbeat": "2026-12-06T11:39:35+01:00",
+  "last_heartbeat": "2026-12-27T11:35:25+01:00",
   "robots": {
    "checked": "2026-12-26T23:53:54+01:00",
    "blocked_us": false,
@@ -123,6 +123,12 @@
     "type": "bloqueo",
     "id": null,
     "text": "motivo: HTTP 403/bloqueo"
+   },
+   {
+    "ts": "2026-12-27T11:35:26+01:00",
+    "type": "latido",
+    "id": null,
+    "text": "0 activos"
    }
   ]
  },
